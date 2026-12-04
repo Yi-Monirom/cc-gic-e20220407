@@ -29,4 +29,4 @@
 EBS volumes can only attach to EC2 instances in the same Availability Zone, so web-standby had to be in us-east-1a. If us-east-1a were completely lost, you would recover the data by creating a new EBS volume from an EBS Snapshot in another Availability Zone like us-east-1b.
 
 ## Clean-Up Confirmation
-- [ ] `site-eip` released, `web-standby`, `web-primary`, `site-data`, `site-sg`, `ha-igw`, and `ha-vpc` deleted.
+- [x] `site-eip` released, `web-standby`, `web-primary`, `site-data`, `site-sg`, `ha-igw`, and `ha-vpc` deleted.
