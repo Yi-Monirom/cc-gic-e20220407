@@ -1,0 +1,16 @@
+﻿Estimate summary
+Upfront cost,Monthly cost,Total 12 months cost,Currency
+0,462.03999999999996,5544.48,USD
+,,* Includes upfront cost
+
+
+Detailed Estimate
+Group hierarchy,Region,Description,Service,Upfront,Monthly,First 12 months total,Currency,Status,Configuration summary
+My Estimate,US West (Oregon),LoadBalancer,Application Load Balancer,0,39.79,477.48,USD,,Number of Application Load Balancers (1)
+My Estimate,US West (Oregon),EC2,Amazon EC2 ,0,23.295625,279.55,USD,,"Tenancy (Shared Instances), Operating system (Linux), Workload (Daily, (Workload days: Monday, Tuesday, Wednesday, Thursday, Friday, Baseline: 1, Peak: 2, Duration of peak: 8 Hr 30 Min)), Advance EC2 instance (t4g.nano), Pricing strategy (On-Demand), Enable monitoring (disabled), EBS Storage amount (30 GB), DT Inbound: Internet (50 GB per month), DT Outbound: Internet (200 GB per month), DT Intra-Region: (0 TB per month)"
+My Estimate,US West (Oregon),Database,Amazon RDS for MySQL,0,398.95,4787.40,USD,,"Storage amount (100 GB), Storage for each RDS instance (General Purpose SSD (gp2)), Nodes (1), Instance type (db.m1.large), Utilization (On-Demand only) (100 %Utilized/Month), Deployment option (Multi-AZ), Pricing strategy (OnDemand)"
+
+
+
+Acknowledgement
+"* AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services."
